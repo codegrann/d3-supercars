@@ -1,4 +1,5 @@
 import * as d3 from 'd3';
+import 'd3-transition';
 import css from './index.module.css';
 import { GroupedCircleData } from '../Types';
 import { carMakeColors } from '../CarMakeColors';
