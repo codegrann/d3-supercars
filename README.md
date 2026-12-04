@@ -21,8 +21,12 @@ Clone the repository and set up your virtual environment:
 1. Clone the repository:
 ```bash
 git clone git@github.com:codegrann/d3-supercars.git
-**OR**
+```
+***OR***
+```bash
 git clone https://github.com/codegrann/d3-supercars.git
+```
+```bash
 cd d3-supercars
 ```
 
