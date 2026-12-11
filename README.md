@@ -34,8 +34,6 @@ cd d3-supercars
 Run the following commands to install all required packages
 ```bash
 npm install
-npm i d3
-npm i @types/d3
 ```
 
 # Running the Application.
