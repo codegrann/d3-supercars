@@ -16,7 +16,7 @@ Before you begin, ensure you have the following installed:
 - [Node.js](https://nodejs.org/en/download)
 
 # Installation
-Clone the repository and set up your virtual environment:
+Clone the repository and install dependencies
 
 1. Clone the repository:
 ```bash
